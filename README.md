@@ -1,9 +1,13 @@
 # ENDO-GDC
 
+<img src="docs/assets/endo-gdc-logo.png" alt="Logotipo do ENDO-GDC" width="96">
+
+[Página do projeto](https://ludes-pesc.github.io/ENDO-GDC/) · [Capítulo publicado na ERSI-RJ 2021](https://doi.org/10.5753/sbc.7872.6.5)
+
 Material de distribuição do ENDO-GDC
 Endogenous Game Design Canvas (ENDO-GDC)
 
-![EndoGDC](https://github.com/LUDES-PESC/ENDO-GDC/assets/3393677/36fea7b4-0583-429c-ae31-ab9d28523eeb)
+![Canvas ENDO-GDC](EndoGDC.png)
 
 O Endogenous Game Design Canvas (ENDO-GDC) é um canvas destinado a criação de propostas conceituais de jogos educacionais endógenos.
 
