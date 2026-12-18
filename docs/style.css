@@ -84,3 +84,4 @@ h3 { font-size: 1.45rem; }
 .languages a:hover { text-decoration: underline; }
 .language-note { font-size: .86rem; }
 @media (max-width: 660px) { .header .languages { margin-left: 0; } }
+.author-link { text-decoration: underline; text-underline-offset: .2em; }
