@@ -1,0 +1,61 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.68in]{geometry}
+\usepackage{fontspec}
+\usepackage[american]{babel}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\usepackage{hyperref}
+\setmainfont{Latin Modern Roman}
+\definecolor{plum}{HTML}{461941}
+\hypersetup{colorlinks=true,urlcolor=plum,linkcolor=plum}
+\pagestyle{plain}
+
+\begin{document}
+\begin{center}
+{\huge\bfseries ENDO-GDC Design Process}\par\medskip
+{\large English guide to the project’s process diagrams}
+\end{center}
+\medskip
+Use the Endogenous Game Design Canvas to develop and review a concept for a game that teaches through play. The process is iterative. Revisit earlier decisions whenever the learning goals, narrative, and mechanics stop supporting one another.
+
+\begin{center}
+\begin{tikzpicture}[
+  stage/.style={draw=plum, rounded corners, fill=plum!7, minimum height=10mm, text width=49mm, align=center},
+  flow/.style={-{Latex[length=2mm]}, thick, draw=plum}, node distance=7mm and 9mm]
+\node[stage] (context) {Define the context};
+\node[stage,right=of context] (learning) {Define learning};
+\node[stage,right=of learning] (story) {Define the narrative};
+\node[stage,below=of context] (play) {Define gameplay};
+\node[stage,right=of play] (limits) {Define constraints};
+\node[stage,right=of limits] (review) {Evaluate the concept};
+\node[stage,below=of review] (experience) {Define the user experience};
+\draw[flow] (context) -- (learning);
+\draw[flow] (learning) -- (story);
+\draw[flow] (story.east) -- +(3mm,0) |- ([yshift=-3.5mm]story.south) -- ([yshift=-3.5mm]context.south) -| (play.north);
+\draw[flow] (play) -- (limits);
+\draw[flow] (limits) -- (review);
+\draw[flow] (review) -- (experience);
+\draw[flow] (review.east) -- +(7mm,0) |- ([yshift=6mm]context.north) -- (context.north);
+\end{tikzpicture}
+\end{center}
+
+\section*{Define the context}
+Identify the problem and characterize the intended players or learners. Check whether the target audience actually faces the problem you have described. If the profile and the problem do not fit, revise the context before moving forward.
+
+\section*{Define learning}
+Select the instructional content and define what learners should be able to do after playing. Write objectives in terms of observable behavior and plan how players will receive feedback on progress toward them.
+
+\section*{Define the narrative}
+Develop the story and specify the objectives the player pursues in the game. Align the player’s goals and decisions with the learning objectives.
+
+\section*{Define gameplay}
+Describe the intended experience (aesthetics), the patterns of play that should emerge (dynamics), and the rules and actions that will produce them (mechanics). Record useful inspirations.
+
+\section*{Define constraints, evaluate, and iterate}
+Record production or use constraints. Evaluate the quality and coherence of the resulting concept. If further iteration is needed, revisit the fields that need work. Carry the agreed concept into user experience design.
+
+\section*{Sources}
+\href{https://github.com/LUDES-PESC/ENDO-GDC/tree/main/Desenho\%20do\%20Processo}{Original process diagrams (pt-BR)} and
+\href{https://doi.org/10.5753/sbc.7872.6.5}{the ERSI-RJ 2021 chapter by Geraldo Xexéo and Bernardo Taucei (pt-BR)}.
+\end{document}

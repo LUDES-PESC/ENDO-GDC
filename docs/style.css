@@ -75,3 +75,12 @@ h3 { font-size: 1.45rem; }
   .wrap { width: calc(100% - 2rem); }
   .cards, .materials { grid-template-columns: 1fr; }
 }
+
+.header { flex-wrap: wrap; }
+.header .languages { display: flex; flex-wrap: nowrap; gap: .35rem; margin-left: auto; }
+.languages a { display: inline-flex; align-items: center; gap: .35rem; white-space: nowrap; padding: .22rem .42rem; border: 1px solid transparent; border-radius: .35rem; font-size: .8rem; text-decoration: none; }
+.languages img { display: block; border-radius: 2px; }
+.languages [aria-current="page"] { border-color: currentColor; font-weight: 750; }
+.languages a:hover { text-decoration: underline; }
+.language-note { font-size: .86rem; }
+@media (max-width: 660px) { .header .languages { margin-left: 0; } }

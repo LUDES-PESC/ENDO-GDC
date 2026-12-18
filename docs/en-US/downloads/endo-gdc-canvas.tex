@@ -1,0 +1,43 @@
+\documentclass{article}
+\usepackage[paperwidth=420mm,paperheight=292mm,margin=0mm]{geometry}
+\usepackage{tikz}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{empty}
+\definecolor{graytile}{HTML}{E7E6E7}
+\definecolor{peach}{HTML}{FFD89B}
+\definecolor{pink}{HTML}{F8CBDE}
+\definecolor{mint}{HTML}{CEEBCE}
+\definecolor{yellowtile}{HTML}{FFF4AD}
+\definecolor{bluegray}{HTML}{C8DDF1}
+\definecolor{ink}{HTML}{251D30}
+
+\newcommand{\tile}[6]{%
+  \fill[#5,rounded corners=2mm] (#1,#2) rectangle (#3,#4);
+  \node[anchor=north west,align=left,inner sep=0,font=\bfseries\fontsize{22}{25}\selectfont,text=ink]
+    at ([xshift=4mm,yshift=-4mm]#1,#4) {#6};
+}
+
+\begin{document}
+\noindent\begin{tikzpicture}[x=1mm,y=1mm]
+  \path[use as bounding box] (0,0) rectangle (420,291.7);
+  \node[anchor=west,inner sep=0,font=\bfseries\fontsize{28}{30}\selectfont,text=ink] at (6,284)
+    {ENDO-GDC};
+  \node[anchor=east,inner sep=0,font=\normalsize,text=ink] at (414,284)
+    {Endogenous Game Design Canvas};
+  \tile{6}{230}{209}{275}{graytile}{Problem}
+  \tile{211}{230}{414}{275}{graytile}{Player / Learner}
+  \tile{6}{183}{209}{228}{peach}{Instructional Content}
+  \tile{211}{183}{414}{228}{pink}{Story}
+  \tile{6}{32}{73}{181}{peach}{Learning\\Objectives}
+  \tile{75}{32}{142}{181}{mint}{Educational\\Feedback}
+  \tile{144}{132}{345}{181}{yellowtile}{Aesthetics}
+  \tile{144}{82}{345}{130}{yellowtile}{Dynamics}
+  \tile{144}{32}{345}{80}{yellowtile}{Mechanics}
+  \tile{347}{32}{414}{181}{pink}{Game\\Objectives}
+  \tile{6}{9}{209}{30}{yellowtile}{Inspirations}
+  \tile{211}{9}{414}{30}{bluegray}{Constraints}
+  \node[anchor=west,inner sep=0,font=\small,text=ink] at (6,5)
+    {English layout based on the ENDO-GDC by Bernardo Taucei and Geraldo Xexéo (LUDES / PESC / COPPE / UFRJ)};
+\end{tikzpicture}
+\end{document}

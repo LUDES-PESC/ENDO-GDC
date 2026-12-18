@@ -1,5 +1,7 @@
 # ENDO-GDC
 
+[Português (pt-BR)](./README.md) · [English (en-US)](README.en-US.md)
+
 <img src="docs/assets/endo-gdc-logo.png" alt="Logotipo do ENDO-GDC" width="96">
 
 [Página do projeto](https://ludes-pesc.github.io/ENDO-GDC/) · [Capítulo publicado na ERSI-RJ 2021](https://doi.org/10.5753/sbc.7872.6.5)
